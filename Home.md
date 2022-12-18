@@ -5,4 +5,4 @@
 
 
 ## 💭 기술 선택 이유
-1. 
+1. (DB 선택)[https://github.com/Wingle-SMWU/Wingle-Backend/wiki/1.-DB-선택]
